@@ -2,7 +2,7 @@
 
 **Effective Date:** April 8, 2026
 
-Women Health ("the App") respects your privacy.
+Women Health respects your privacy.
 
 ## 1. Data We Process
 The App processes health-related information you enter or generate in the app, such as:
